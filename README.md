@@ -1,9 +1,12 @@
 # Cinder Cove Kart GP
 
-An original top-down kart racer for the browser. Three laps around a sunset
-coastal circuit against five AI rivals: drift the bends to charge a boost,
-grab item boxes (Turbo Chili, Soap Slick, Bubble Shield), collect coins,
-hit the boost pads, and mind the grass — it slows you down.
+An original kart racer for the browser with a heading-up chase camera: the
+world rotates around your kart and your nose always points up-screen, so
+the road ahead is what fills the view (the minimap stays north-up, with a
+heading arrow for your kart). Three laps around a sunset coastal circuit
+against five AI rivals: drift the bends to charge a boost, grab item boxes
+(Turbo Chili, Soap Slick, Bubble Shield), collect coins, hit the boost
+pads, and mind the grass — it slows you down.
 
 Everything — track, art, sound — is generated in code in one HTML file.
 No build step, no dependencies, no network requests. Works offline.
